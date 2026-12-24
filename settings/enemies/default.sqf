@@ -53,8 +53,10 @@ OPEX_enemy_units = OPEX_enemy_commonUnits + OPEX_enemy_commonUnits + OPEX_enemy_
 // VEHICLES
 OPEX_enemy_transportTrucks = ["I_G_Van_01_transport_F", "O_G_Van_01_transport_F", "C_Van_01_transport_F", "C_Truck_02_transport_F", "C_Truck_02_covered_F"];
 OPEX_enemy_fuelTrucks = ["I_G_Van_01_fuel_F", "O_G_Van_01_fuel_F", "C_Van_01_fuel_F", "C_Truck_02_fuel_F"];
+OPEX_enemy_motorcycles = []; // part of the transport cars, too small for a squad
 OPEX_enemy_transportCars = ["I_G_Offroad_01_F", "O_G_Offroad_01_F", "C_Offroad_01_F"];
 OPEX_enemy_combatCars = ["I_G_Offroad_01_armed_F", "O_G_Offroad_01_armed_F"];
+OPEX_enemy_bossCars = OPEX_enemy_combatCars;
 OPEX_enemy_motorizedVehicles = OPEX_enemy_transportTrucks + OPEX_enemy_transportCars + OPEX_enemy_combatCars;
 OPEX_enemy_zodiacs = ["I_G_Boat_Transport_01_F", "O_G_Boat_Transport_01_F"];
 OPEX_enemy_ships = ["C_Boat_Civil_01_F"];

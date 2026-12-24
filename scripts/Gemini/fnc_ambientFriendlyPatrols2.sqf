@@ -1,25 +1,16 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if ((OPEX_assignedTask) && (OPEX_taskID == "06")) exitWith {};
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
 
 // SPAWNING FRIENDS
-private _type = selectRandomWeighted [
-	"infantry", 0.45,
-	"motorized", 0.45,
-	"armored", 0.10
-];
+private _type = ["infantry"];
 private _squad = [OPEX_friendly_side1, _type, selectRandom [4,8], _player, [OPEX_spawnDistanceMini, OPEX_spawnDistanceMaxi], "patrol", _player, OPEX_friendly_AIskill, 100, "distance", true] call Gemini_fnc_spawnSquad;
 if (isNil "_squad") exitWith {};
 
-OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) + 1)];
+[_entry, _squad] call Gemini_fnc_ambientWatch;
 
-[_squad, _index] spawn {
-	params ["_squad", "_index"];
-	waitUntil {sleep 5; (!([leader _squad] call Gemini_fnc_isPlayerNearby)) || (count units _squad == 0)};
-	OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) - 1)];
-};
 
 // SENDING RADIO MESSAGE + CREATING MARKER TO INFORM PLAYERS THAT A FRIEND PATROL IS NEARBY
 {if (_x distance2D _player <= OPEX_spawnDistanceMini / 3) then {["Base", "STR_radio_friendliesNearby"] remoteExec ["Gemini_fnc_commandChat", _x]}} forEach OPEX_playingPlayers; // TODO: Inform all players about firendly patrol operating in area with general position

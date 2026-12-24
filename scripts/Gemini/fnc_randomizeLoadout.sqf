@@ -52,6 +52,8 @@ switch (_side) do
 						default 							{_proba_balaclava = 50; _proba_headgear = 75; _proba_beard = 50; _proba_scarf = 50; _proba_glasses = 10; _proba_vest = 50; _proba_backpack = 25};
 					};
 
+				private _spareRockets = 0; // rounds in the backpack, in addition to the loaded one
+
 				// SETTING GEAR (DEPENDING ON THE ENEMY TYPE)
 				switch (typeOf _unit) do
 					{
@@ -123,7 +125,16 @@ switch (_side) do
 								_backpack = selectRandom OPEX_enemy_commonBackpacks;
 								_rifle = selectRandom OPEX_enemy_commonRifles;
 								_handgun = selectRandom OPEX_enemy_commonHandguns;
-								_launcher = selectRandom OPEX_enemy_ATlaunchers
+								_launcher = if (isNil "OPEX_enemy_ATlaunchersWeights") then {selectRandom OPEX_enemy_ATlaunchers} else {selectRandomWeighted OPEX_enemy_ATlaunchersWeights};
+
+								// A reloadable launcher gets spare rounds and always a backpack. A disposable launcher gets none.
+								private _launcherCfg = configFile >> "CfgWeapons" >> _launcher;
+								if ((getNumber (_launcherCfg >> "rhs_disposable") == 0) && !("CBA_FakeLauncherMagazine" in getArray (_launcherCfg >> "magazines"))) then
+									{
+										_spareRockets = selectRandom [1,2,2,3];
+										_proba_backpack = 100;
+										if (_backpack == "") then {_backpack = "B_AssaultPack_rgr"};
+									};
 							};
 						case (OPEX_enemy_AA):
 							{
@@ -194,13 +205,17 @@ switch (_side) do
 				if ((random 100 < _proba_vest) && (_vest != "") && (count (OPEX_enemy_commonVests + OPEX_enemy_beltVests + OPEX_enemy_grenadierVests) > 0)) then {_unit addVest _vest};
 				if ((random 100 < _proba_backpack) && (_backpack != "")) then {_unit addBackpackGlobal _backpack; waitUntil {!isNull backpackContainer _unit}};	
 
+				// THE SPARE ROUNDS GO INTO THE BACKPACK FIRST, BEFORE THE RIFLE MAGAZINES FILL IT (one more round, because the launcher takes one)
+				private _rocket = "";
+				if (_launcher != "") then {_rocket = selectRandom ((configFile >> "CfgWeapons" >> _launcher >> "magazines") call BIS_fnc_GetCfgData)};
+				if (_spareRockets > 0) then {for "_i" from 0 to _spareRockets do {if (_unit canAddItemToBackpack _rocket) then {_unit addItemToBackpack _rocket}}};
+
 				// ASSIGNING WEAPONS
 				if (_rifle != "") then {[_unit, _rifle, selectRandom [2,3,3,4,4,5,5]] call BIS_fnc_addWeapon};
 				if ((_handgun != "") && (random 100 <= 35)) then {[_unit, _handgun, selectRandom [1,2,3]] call BIS_fnc_addWeapon};
 				//if (_launcher != "") then {[_unit, _launcher, 1 + round (random 2)] call BIS_fnc_addWeapon}; // this command doesn't work if the unit has not enough empty space, so using the commands below instead (thanks to Bardosy https://forums.bohemia.net/forums/topic/171758-addmagazine-to-rpg-launcher-does-not-work/)
 				if (_launcher != "") then
 					{
-						private _rocket = selectRandom ((configFile >> "CfgWeapons" >> _launcher >> "magazines") call BIS_fnc_GetCfgData);
 						if (backpack _unit == "")
 						then
 							{
@@ -212,8 +227,8 @@ switch (_side) do
 							}
 						else
 							{
-								_unit addMagazine [_rocket, selectRandom [1,1,2]];
-								_unit addWeapon _launcher;
+								if (_spareRockets == 0) then {_unit addMagazine _rocket};
+								_unit addWeapon _launcher; // the launcher takes one round from the inventory
 							};
 					};
 

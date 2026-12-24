@@ -30,6 +30,9 @@ call compile preProcessFileLineNumbers "settings\enemies\default.sqf";
 // FRIENDS
 call compile preProcessFileLineNumbers "settings\friends\default.sqf";
 
+// AMBIENT SPAWN
+call compile preProcessFileLineNumbers "settings\ambient\default.sqf";
+
 // PRESS
 call compile preProcessFileLineNumbers "settings\press\vanilla.sqf";
 call compile preProcessFileLineNumbers "settings\press\xnooz.sqf";

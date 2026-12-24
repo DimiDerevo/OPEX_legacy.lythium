@@ -22,6 +22,7 @@ if (random 100 <= _probability) then
 		// LOOKING FOR AN EMPTY POSITION
 		private ["_emptyPos"];
 		if (_radius isEqualTo [0,0]) then {_emptyPos = _center} else {_emptyPos = ["land", _center, _radius select 0, _radius select 1, 10] call Gemini_fnc_findPos};
+		if (_emptyPos isEqualTo [0,0,0]) exitWith {}; // no valid position: no vehicle, not a vehicle at the map corner
 
 		// SPAWNING VEHICLE
 		private _vehicle = [_vehicleType, _emptyPos, random 360, true, _lifeTime] call Gemini_fnc_createVehicle;

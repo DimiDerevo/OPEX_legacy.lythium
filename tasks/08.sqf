@@ -49,7 +49,7 @@
 
 	// LOOKING FOR AN APPROPRIATE MEETING POSITION (INSIDE OR OUTSIDE)
 	private ["_meetingPos"];
-	if ((!("_buildingPos" isEqualTo [0,0,0])) && (random (1 - rain) < 0.5))
+	if ((!(_buildingPos isEqualTo [0,0,0])) && (random (1 - rain) < 0.5))
 
 		// LOOKING FOR INSIDE POSITION
 			then
@@ -71,6 +71,9 @@
 					_meetingPos = ["land", _villagePos, 0, _villageSize * 0.75] call Gemini_fnc_findPos;
 					_outsideMeeting = true;
 				};
+
+	// NO BUILDING FOUND: THE PATROLS USE THE VILLAGE CENTER
+	if (_buildingPos isEqualTo [0,0,0]) then {_buildingPos = _villagePos};
 
 // =========================================================================================================
 // CREATING MARKERS
@@ -191,7 +194,6 @@
 	[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _meetingPos, 100, [OPEX_enemy_rifleman, selectRandom [1,2,3]], 100, "task"] call Gemini_fnc_spawnVehicle;
 	[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _meetingPos, 100, [OPEX_enemy_rifleman, selectRandom [1,2,3]], 100, "task"] call Gemini_fnc_spawnVehicle;
 	[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _meetingPos, 100, [OPEX_enemy_rifleman, selectRandom [1,2,3]], 100, "task"] call Gemini_fnc_spawnVehicle;
-	[OPEX_enemy_armored, OPEX_enemy_side1, _meetingPos, 250, [OPEX_enemy_crewman, 3], 50, "task"] call Gemini_fnc_spawnVehicle;
 
 	// BODYGUARDS
 	[_meetingPos, [10,25], selectRandom [3,4,5], OPEX_enemy_side1, [OPEX_enemy_rifleman], OPEX_enemy_AIskill, "task"] call Gemini_fnc_spawnUnitsStandingOutside;

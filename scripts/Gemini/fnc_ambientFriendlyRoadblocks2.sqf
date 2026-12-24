@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -27,6 +27,8 @@ private _roadPos = getPosATL _road;
 private _dir1 = [_road, _road1] call BIS_fnc_dirTo;
 private _dir2 = [_road, _road2] call BIS_fnc_dirTo;
 
+[_entry, _roadPos, OPEX_friendly_side1] call Gemini_fnc_ambientWatch;
+
 // SPAWNING ROADBLOCK
 private _roadblock = selectRandom ["compositions\friendlyRoadblock_a.sqf", "compositions\friendlyRoadblock_b.sqf", "compositions\friendlyRoadblock_c.sqf"];
 0 = [_roadPos, selectRandom [_dir1, _dir2], call (compile (preprocessFileLineNumbers _roadblock))] call BIS_fnc_ObjectsMapper;
@@ -46,17 +48,9 @@ if (isNil "_squad") exitWith {};
 //[OPEX_friendly_side1, ["infantry"], selectRandom [2,2,3,3,3,5], _roadPos, [10, 100], "patrol", _roadPos, OPEX_friendly_AIskill, 75] call Gemini_fnc_spawnSquad;
 {if (true) then {["Base", "STR_radio_friendliesNearby"] remoteExec ["Gemini_fnc_commandChat", _x]}} forEach OPEX_playingPlayers;
 
-OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) + 1)];
-
 // SPAWNING VEHICLES
 [OPEX_friendly_mechanizedVehicles, OPEX_friendly_side1, _roadPos, [10,40], [OPEX_friendly_commonUnits, ceil (random 3)], 75] call Gemini_fnc_spawnVehicle;
 [OPEX_friendly_mechanizedVehicles, OPEX_friendly_side1, _roadPos, [10,40], [OPEX_friendly_commonUnits, ceil (random 3)], 50] call Gemini_fnc_spawnVehicle;
-
-[_roadPos, _index] spawn {
-	params ["_roadPos", "_index"];
-	waitUntil {sleep 5; (_roadPos call Gemini_fnc_isUnplayedArea)};
-	OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) - 1)];
-};
 
 [[format ["OPEX_debugMarker_ambient_%1", random 100000], _roadPos, "ICON", "mil_warning", [0.8, 0.8], 0, "Solid", "ColorBlue", 1, "ROADBLOCK"], "west", "distance"] spawn Gemini_fnc_createMarker2;
 

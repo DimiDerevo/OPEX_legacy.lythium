@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 // GETTING SPOTTED PLAYERS
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
@@ -12,20 +12,14 @@ private _reinforcePos = getPosATL _player;
 
 // SPAWNING ENEMIES
 private _type = selectRandomWeighted [
-	"infantry", 0.45,
-	"motorized", 0.45,
-	"armored", 0.10
+	"infantry", 0.75,
+	"motorized", 0.25
 ];
-private _squad = [OPEX_enemy_side1, _type, selectRandom [3,3,3,5,5,5,5,5,8], _player, [OPEX_spawnDistanceMini, OPEX_spawnDistanceMaxi], "attack", [_reinforcePos#0 + (random 250) - (random 250), _reinforcePos#1 + (random 250) - (random 250), _reinforcePos#2], OPEX_enemy_AIskill, 100] call Gemini_fnc_spawnSquad;
+private _squad = [OPEX_enemy_side1, [_type], selectRandom [3,3,3,5,5,5,5,5,8], _player, [OPEX_spawnDistanceMini, OPEX_spawnDistanceMaxi], "attack", [_reinforcePos#0 + (random 250) - (random 250), _reinforcePos#1 + (random 250) - (random 250), _reinforcePos#2], OPEX_enemy_AIskill, 100] call Gemini_fnc_spawnSquad;
 if (isNil "_squad") exitWith {};
 
-OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) + 1)];
+[_entry, _squad] call Gemini_fnc_ambientWatch;
 
-[_squad, _index] spawn {
-	params ["_squad", "_index"];
-	waitUntil {sleep 5; (!([leader _squad] call Gemini_fnc_isPlayerNearby)) || (count units _squad == 0)};
-	OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) - 1)];
-};
 
 // DEBUGGING
 if (OPEX_debug) then {

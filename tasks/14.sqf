@@ -66,12 +66,11 @@
 // =========================================================================================================
 
 	// SPAWNING STATIC DEFENSE
-	[_campPos, OPEX_enemy_statics + OPEX_enemy_MGstatics + OPEX_enemy_MGstatics, OPEX_enemy_side1, random 360, _campRadius * 3, selectRandom [1,2,3], 95, "task"] call Gemini_fnc_spawnStaticDefense;
+	[_campPos, OPEX_enemy_MGstatics + OPEX_enemy_MGstatics + OPEX_enemy_ATstatics, OPEX_enemy_side1, random 360, _campRadius * 3, selectRandom [1,2,3], 95, "task"] call Gemini_fnc_spawnStaticDefense;
 
 	// SPAWNING EMPTY VEHICLES
 	[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _campPos, _campRadius, [OPEX_enemy_commonUnits, 0], 100, "task"] call Gemini_fnc_spawnVehicle;
 	[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _campPos, _campRadius, [OPEX_enemy_commonUnits, 0], 75, "task"] call Gemini_fnc_spawnVehicle;
-	[OPEX_enemy_armored, OPEX_enemy_side1, _campPos, _campRadius, [OPEX_enemy_crewman, 3], 25, "task"] call Gemini_fnc_spawnVehicle;
 
 	// SPAWNING ENEMIES
 	[_campPos, _campRadius, selectRandom [5,8,10,12,15,20,25], OPEX_enemy_side1, OPEX_enemy_units, OPEX_enemy_AIskill, "task"] call Gemini_fnc_spawnUnitsStandingInside;

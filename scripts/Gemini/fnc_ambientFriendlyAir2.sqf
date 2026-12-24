@@ -1,4 +1,4 @@
-params ["_index"];
+params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -26,7 +26,7 @@ private _az = [_startPos, _endPos] call BIS_fnc_dirTo;
 
 // CALCULATING DESTINATION
 private _vehicle = ([_startPos, _az, _class, west] call BIS_fnc_spawnVehicle) select 0;
-OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) + 1)];
+[_entry, _vehicle] call Gemini_fnc_ambientWatch;
 [_vehicle, "distance"] call Gemini_fnc_setLifeTime;
 
 private _markerStart = "";
@@ -39,11 +39,10 @@ if (OPEX_debug) then {
 	_markerEnd = [[format ["OPEX_debugMarker_ambient_%1", random 100000], _endPos, "ICON", "mil_end", [0.8, 0.8], 0, "Solid", "ColorBlue", 1, "AIR END"], "zeus", "unlimited"] call Gemini_fnc_createMarker2;
 };
 
-[_vehicle, _markerStart, _markerEnd, _index] spawn {
-	params ["_vehicle", "_markerStart", "_markerEnd", "_index"];
+[_vehicle, _markerStart, _markerEnd] spawn {
+	params ["_vehicle", "_markerStart", "_markerEnd"];
 	waitUntil {sleep 5; (!alive _vehicle)};
 	deleteMarker _markerStart; deleteMarker _markerEnd;
-	OPEX_ambientFriendData#_index#1 set [0, ((OPEX_ambientFriendData#_index#1#0) - 1)];
 };
 
 _vehicle doMove _endPos;

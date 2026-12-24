@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=4002;
+		nextID=4352;
 	};
 	class Camera
 	{
-		pos[]={11830.482,38.120167,2258.0188};
-		dir[]={-0.71371549,-0.41321957,0.56573468};
-		up[]={-0.32387951,0.91059995,0.25672603};
-		aside[]={0.6212393,1.3955287e-07,0.7837441};
+		pos[]={11771.285,39.602222,2289.9607};
+		dir[]={0.6038453,-0.50797921,0.61445707};
+		up[]={0.35609254,0.86132926,0.36235124};
+		aside[]={0.71332067,-4.5369961e-07,-0.70099485};
 	};
 };
 binarizationWanted=0;
@@ -31,6 +31,7 @@ sourceName="OPEX_legacy";
 addons[]=
 {
 	"A3_Characters_F",
+	"cigs_ai_presets_factions_vanilla",
 	"A3_Props_F_Destroyer_Military_BriefingRoomScreen",
 	"A3_Structures_F_EPB_Furniture",
 	"A3_Structures_F_Furniture",
@@ -53,6 +54,7 @@ addons[]=
 	"A3_Props_F_Enoch_Items_Documents",
 	"A3_Props_F_Enoch_Military_Equipment",
 	"A3_Structures_F_Items_Electronics",
+	"A3_Props_F_Globe_Military_Equipment",
 	"A3_Signs_F_Signs_Ad",
 	"A3_Props_F_Orange_Items_Decorative",
 	"A3_Structures_F_Bootcamp_Items_Electronics",
@@ -164,7 +166,6 @@ addons[]=
 	"A3_Structures_F_System",
 	"A3_Props_F_Exp_Industrial_HeavyEquipment",
 	"A3_Structures_F_Argo_Industrial_Materials",
-	"A3_Structures_F_Heli_Items_Airport",
 	"A3_Structures_F_Heli_Ind_Airport",
 	"cba_xeh",
 	"po_factions_me",
@@ -214,7 +215,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=101;
+		items=103;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -224,672 +225,686 @@ class AddonsMetaData
 		};
 		class Item1
 		{
+			className="cigs_ai_presets_factions";
+			name="Immersive Cigs - Rewrite - AI Cigs - Faction Presets";
+			author="Immersive Cigs - Rewrite Team";
+			url="https://github.com/CVO-Org/immersive-cigs-rewrite";
+		};
+		class Item2
+		{
 			className="A3_Props_F_Destroyer";
 			name="Arma 3 Destroyer - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item2
+		class Item3
 		{
 			className="A3_Structures_F_EPB";
 			name="Arma 3 Adapt Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item3
+		class Item4
 		{
 			className="A3_Structures_F";
 			name="Arma 3 - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item4
+		class Item5
 		{
 			className="A3_Props_F_Orange";
 			name="Arma 3 Orange - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item5
+		class Item6
 		{
 			className="A3_Props_F_Enoch";
 			name="Arma 3 Contact Platform - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item6
+		class Item7
 		{
 			className="A3_Structures_F_Orange";
 			name="Arma 3 Orange - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item7
+		class Item8
 		{
 			className="A3_Structures_F_Mil";
 			name="Arma 3 - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item8
+		class Item9
 		{
 			className="A3_Structures_F_Heli";
 			name="Arma 3 Helicopters - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item9
+		class Item10
 		{
 			className="ace_sitting";
 			name="ACE3 - Sitting";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item10
+		class Item11
 		{
 			className="A3_Structures_F_EPC";
 			name="Arma 3 Win Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item11
+		class Item12
 		{
 			className="A3_Structures_F_Globe";
 			name="O&T Expansion Eden - Buildings and Structures";
 			author="Trager";
 			url="https://steamcommunity.com/workshop/filedetails/?id=1923321700";
 		};
-		class Item12
+		class Item13
 		{
 			className="A3_Structures_F_EPA";
 			name="Arma 3 Survive Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item13
+		class Item14
+		{
+			className="A3_Props_F_Globe";
+			name="O&T Expansion Eden - Decorative and Mission Objects";
+			author="Trager";
+			url="https://steamcommunity.com/workshop/filedetails/?id=1923321700";
+		};
+		class Item15
 		{
 			className="A3_Signs_F";
 			name="Arma 3 - Signs";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item14
+		class Item16
 		{
 			className="A3_Structures_F_Bootcamp";
 			name="Arma 3 Bootcamp Update - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item15
+		class Item17
 		{
 			className="ace_field_rations";
 			name="ACE3 - Field Rations";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item16
+		class Item18
 		{
 			className="ace_dragging";
 			name="ACE3 - Dragging";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item17
+		class Item19
 		{
 			className="A3_Props_F_Exp_A";
 			name="Arma 3 Nexus Update - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item18
+		class Item20
 		{
 			className="A3_Misc_F";
 			name="Arma 3 - 3D Aids and Helpers";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item19
+		class Item21
 		{
 			className="A3_Modules_F";
 			name="Arma 3 Alpha - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item20
+		class Item22
 		{
 			className="A3_Supplies_F_Heli";
 			name="Arma 3 Helicopters - Ammoboxes and Supplies";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item21
+		class Item23
 		{
 			className="ace_cargo";
 			name="ACE3 - Cargo";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item22
+		class Item24
 		{
 			className="A3_Structures_F_Exp";
 			name="Arma 3 Apex - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item23
+		class Item25
 		{
 			className="ace_logistics_wirecutter";
 			name="ACE3 - Logistics Wire Cutter";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item24
+		class Item26
 		{
 			className="A3_Props_F_Exp";
 			name="Arma 3 Apex - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item25
+		class Item27
 		{
 			className="A3_Structures_F_Mark";
 			name="Arma 3 Marksmen - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item26
+		class Item28
 		{
 			className="ace_rearm";
 			name="ACE3 - Rearm";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item27
+		class Item29
 		{
 			className="A3_Weapons_F";
 			name="Arma 3 Alpha - Weapons and Accessories";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item28
+		class Item30
 		{
 			className="A3_Props_F_Jets";
 			name="Arma 3 Jets - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item29
+		class Item31
 		{
 			className="A3_Supplies_F_Exp";
 			name="Arma 3 Apex - Ammoboxes and Supplies";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item30
+		class Item32
 		{
 			className="A3_Air_F_Orange";
 			name="Arma 3 Orange - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item31
+		class Item33
 		{
 			className="kat_circulation";
 			name="KAT - ADV Medical: Circulation";
 			author="Katalam";
 			url="https://github.com/KAT-Advanced-Medical/KAM";
 		};
-		class Item32
+		class Item34
 		{
 			className="kat_pharma";
 			name="KAT - ADV Medical: Pharma";
 			author="Katalam";
 			url="https://github.com/KAT-Advanced-Medical/KAM";
 		};
-		class Item33
+		class Item35
 		{
 			className="kat_misc";
 			name="KAT - ADV Medical: MISC";
 			author="Katalam";
 			url="https://github.com/KAT-Advanced-Medical/KAM";
 		};
-		class Item34
+		class Item36
 		{
 			className="A3_Supplies_F_Orange";
 			name="Arma 3 Orange - Ammoboxes and Supplies";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item35
+		class Item37
 		{
 			className="A3_Structures_F_Ind";
 			name="Arma 3 - Industrial Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item36
+		class Item38
 		{
 			className="Jbad_misc_market";
 			name="Jbad_misc_market";
 		};
-		class Item37
+		class Item39
 		{
 			className="A3_Structures_F_Enoch_Military";
 			name="Arma 3 Contact Platform - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item38
+		class Item40
 		{
 			className="kat_stretcher";
 			name="KAT - ADV Medical: Stretcher";
 			author="Katalam";
 			url="https://github.com/KAT-Advanced-Medical/KAM";
 		};
-		class Item39
+		class Item41
 		{
 			className="A3_Structures_F_Exp_Civilian";
 			name="Arma 3 Apex - Civilian Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item40
+		class Item42
 		{
 			className="ace_refuel";
 			name="ACE3 - Refuel";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item41
+		class Item43
 		{
 			className="A3_Structures_F_Kart";
 			name="Arma 3 Karts - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item42
+		class Item44
 		{
 			className="A3_Props_F_Tank";
 			name="Arma 3 Tank - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item43
+		class Item45
 		{
 			className="A3_Structures_F_Tank";
 			name="Arma 3 Tank - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item44
+		class Item46
 		{
 			className="emr_main";
 			name="Enhanced Movement Rework";
 			author="Simplex Team";
 			url="https://github.com/SceptreOfficial/Enhanced-Movement-Rework";
 		};
-		class Item45
+		class Item47
 		{
 			className="A3_Structures_F_Exp_Industrial";
 			name="Arma 3 Apex - Industrial Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item46
+		class Item48
 		{
 			className="A3_Structures_F_Exp_Commercial";
 			name="Arma 3 Apex - Commercial Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item47
+		class Item49
 		{
 			className="A3_Characters_F_Exp";
 			name="Arma 3 Apex - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item48
+		class Item50
 		{
 			className="A3_Weapons_F_Mark";
 			name="Arma 3 Marksmen - Weapons and Accessories";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item49
+		class Item51
 		{
 			className="A3_Weapons_F_Enoch";
 			name="Arma 3 Contact Platform - Weapons and Accessories";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item50
+		class Item52
 		{
 			className="cba_jam";
 			name="Community Base Addons - Joint Ammo Magazines";
 			author="CBA Team";
 			url="https://www.github.com/CBATeam/CBA_A3";
 		};
-		class Item51
+		class Item53
 		{
 			className="ace_overheating";
 			name="ACE3 - Overheating";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item52
+		class Item54
 		{
 			className="ace_scopes";
 			name="ACE3 - Scopes";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item53
+		class Item55
 		{
 			className="ace_smallarms";
 			name="ACE3 - Small Arms";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item54
+		class Item56
 		{
 			className="ace_ai";
 			name="ACE3 - AI";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item55
+		class Item57
 		{
 			className="ace_ballistics";
 			name="ACE3 - Ballistics";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item56
+		class Item58
 		{
 			className="ace_reload";
 			name="ACE3 - Reload";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item57
+		class Item59
 		{
 			className="acre_main";
 			name="ACRE2 - Main";
 			author="ACRE2Team";
 			url="https://github.com/IDI-Systems/acre2";
 		};
-		class Item58
+		class Item60
 		{
 			className="ace_attach";
 			name="ACE3 - Attach";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item59
+		class Item61
 		{
 			className="ace_chemlights";
 			name="ACE3 - Chemlights";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item60
+		class Item62
 		{
 			className="ace_medical_treatment";
 			name="ACE3 - Medical Treatment";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item61
+		class Item63
 		{
 			className="ace_interaction";
 			name="ACE3 - Interaction";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item62
+		class Item64
 		{
 			className="A3_Structures_F_Enoch_Infrastructure";
 			name="Arma 3 Contact Platform - Infrastructure Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item63
+		class Item65
 		{
 			className="rhsusf_c_statics";
 			name="RHSUSF Static Weapons";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item64
+		class Item66
 		{
 			className="ace_concertina_wire";
 			name="ACE3 - Concertina Wire";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item65
+		class Item67
 		{
 			className="A3_Structures_F_Argo";
 			name="Arma 3 Malden - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item66
+		class Item68
 		{
 			className="po_factions_me";
 			name="po_factions_me";
 			author="Leight, Keeway";
 		};
-		class Item67
+		class Item69
 		{
 			className="ace_explosives";
 			name="ACE3 - Explosives";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item68
+		class Item70
 		{
 			className="ace_parachute";
 			name="ACE3 - Parachute";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item69
+		class Item71
 		{
 			className="A3_Air_F";
 			name="Arma 3 Alpha - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item70
+		class Item72
 		{
 			className="acre_sys_intercom";
 			name="ACRE2 - Vehicle Intercom";
 			author="ACRE2Team";
 			url="https://github.com/IDI-Systems/acre2";
 		};
-		class Item71
+		class Item73
 		{
 			className="A3_Air_F_Beta";
 			name="Arma 3 Beta - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item72
+		class Item74
 		{
 			className="A3_Armor_F_Beta";
 			name="Arma 3 Beta - Armored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item73
+		class Item75
 		{
 			className="ace_vehicle_damage";
 			name="ACE3 - Vehicle Damage";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item74
+		class Item76
 		{
 			className="A3_Soft_F_Beta";
 			name="Arma 3 Beta - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item75
+		class Item77
 		{
 			className="A3_Armor_F_Gamma";
 			name="Arma 3 - Armored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item76
+		class Item78
 		{
 			className="A3_Armor_F_EPC";
 			name="Arma 3 Win Episode - Armored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item77
+		class Item79
 		{
 			className="ace_viewports";
 			name="ACE3 - Viewports";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item78
+		class Item80
 		{
 			className="A3_Soft_F_Gamma";
 			name="Arma 3 - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item79
+		class Item81
 		{
 			className="USAF_ServiceMenu";
 			name="USAF_ServiceMenu";
 			author="USAF Mod Team";
 		};
-		class Item80
+		class Item82
 		{
 			className="A3_Soft_F";
 			name="Arma 3 Alpha - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item81
+		class Item83
 		{
 			className="A3_Soft_F_Exp";
 			name="Arma 3 Apex - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item82
+		class Item84
 		{
 			className="SFSM_fipo";
 			name="sfsm_fipo";
 		};
-		class Item83
+		class Item85
 		{
 			className="A3_Modules_F_Curator";
 			name="Arma 3 Zeus Update - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item84
+		class Item86
 		{
 			className="IC_improvedcraters";
 			name="Improved Craters";
 			author="Havoc";
 		};
-		class Item85
+		class Item87
 		{
 			className="Jbad_Wall_L";
 			name="Jbad_Wall_L";
 		};
-		class Item86
+		class Item88
 		{
 			className="Jbad_afghan_houses_c";
 			name="Jbad_afghan_houses_c";
 		};
-		class Item87
+		class Item89
 		{
 			className="Jbad_afghan_houses_old";
 			name="Jbad_afghan_houses_old";
 		};
-		class Item88
+		class Item90
 		{
 			className="Jbad_mil";
 			name="Jbad_mil";
 		};
-		class Item89
+		class Item91
 		{
 			className="ffaa_casas_af";
 			name="ffaa_casas_af";
 		};
-		class Item90
+		class Item92
 		{
 			className="Bro_MSW_Base";
 			name="Modular Shoothouse [Bromine]";
 			author="Bromine";
 		};
-		class Item91
+		class Item93
 		{
 			className="lythiumenv";
 			name="LYTHIUMENV - Enviorement and Structures";
 			author="FFAA_MOD";
 			url="http://ffaamod.es";
 		};
-		class Item92
+		class Item94
 		{
 			className="jbad_opxmisc2_sidewalks";
 			name="jbad_opxmisc2_sidewalks";
 		};
-		class Item93
+		class Item95
 		{
 			className="Jbad_Misc_Fountain";
 			name="Jbad_Misc_Fountain";
 		};
-		class Item94
+		class Item96
 		{
 			className="Jbad_A_Villa";
 			name="Jbad_A_Villa";
 		};
-		class Item95
+		class Item97
 		{
 			className="A3_Vegetation_F_Vanila_expEden";
 			name="O&T Expansion Eden - Flora";
 			author="Trager";
 			url="https://steamcommunity.com/workshop/filedetails/?id=1923321700";
 		};
-		class Item96
+		class Item98
 		{
 			className="rhsgref_c_vehicles_ret";
 			name="GREF Vehicle Retextures";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item97
+		class Item99
 		{
 			className="A3_Static_F";
 			name="Arma 3 Alpha - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item98
+		class Item100
 		{
 			className="Jbad_afghan_houses";
 			name="Jbad_afghan_houses";
 		};
-		class Item99
+		class Item101
 		{
 			className="rhs_c_trucks";
 			name="GAZ-66";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item100
+		class Item102
 		{
 			className="po_factions_fic";
 			name="po_factions_fic";
@@ -13249,14 +13264,14 @@ class Mission
 														};
 														class Attribute1
 														{
-															property="face";
-															expression="_this setface _value;";
+															property="enableStamina";
+															expression="_this enablestamina _value;";
 															class Value
 															{
 																class data
 																{
-																	singleType="STRING";
-																	value="WhiteHead_06";
+																	singleType="BOOL";
+																	value=0;
 																};
 															};
 														};
@@ -13288,14 +13303,14 @@ class Mission
 														};
 														class Attribute4
 														{
-															property="enableStamina";
-															expression="_this enablestamina _value;";
+															property="face";
+															expression="_this setface _value;";
 															class Value
 															{
 																class data
 																{
-																	singleType="BOOL";
-																	value=0;
+																	singleType="STRING";
+																	value="WhiteHead_06";
 																};
 															};
 														};
@@ -13337,14 +13352,14 @@ class Mission
 														};
 														class Attribute1
 														{
-															property="face";
-															expression="_this setface _value;";
+															property="enableStamina";
+															expression="_this enablestamina _value;";
 															class Value
 															{
 																class data
 																{
-																	singleType="STRING";
-																	value="WhiteHead_04";
+																	singleType="BOOL";
+																	value=0;
 																};
 															};
 														};
@@ -13376,14 +13391,14 @@ class Mission
 														};
 														class Attribute4
 														{
-															property="enableStamina";
-															expression="_this enablestamina _value;";
+															property="face";
+															expression="_this setface _value;";
 															class Value
 															{
 																class data
 																{
-																	singleType="BOOL";
-																	value=0;
+																	singleType="STRING";
+																	value="WhiteHead_04";
 																};
 															};
 														};
@@ -13921,7 +13936,7 @@ class Mission
 												dynamicSimulation=1;
 											};
 											id=252;
-											atlOffset=0.00031852722;
+											atlOffset=-140.66;
 										};
 										class Item1
 										{
@@ -15018,7 +15033,7 @@ class Mission
 												class Attribute1
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -20869,7 +20884,6 @@ class Mission
 												angles[]={0,2.8541698,0};
 											};
 											side="Empty";
-											flags=4;
 											class Attributes
 											{
 												createAsSimpleObject=1;
@@ -20877,7 +20891,7 @@ class Mission
 											};
 											id=511;
 											type="Land_Tablet_02_F";
-											atlOffset=0.033519745;
+											atlOffset=0.81592941;
 											class CustomAttributes
 											{
 												class Attribute0
@@ -22632,7 +22646,7 @@ class Mission
 												class Attribute0
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -23028,7 +23042,7 @@ class Mission
 												class Attribute1
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -25152,7 +25166,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -25249,7 +25263,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -25530,7 +25544,6 @@ class Mission
 										angles[]={0,2.4933801,0};
 									};
 									side="Empty";
-									flags=4;
 									class Attributes
 									{
 										createAsSimpleObject=1;
@@ -25538,7 +25551,7 @@ class Mission
 									};
 									id=677;
 									type="Land_FirstAidKit_01_closed_F";
-									atlOffset=0.00034332275;
+									atlOffset=0.55826569;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -25679,7 +25692,7 @@ class Mission
 									};
 									id=694;
 									type="Land_Defibrillator_F";
-									atlOffset=0.0728302;
+									atlOffset=3.8146973e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26290,7 +26303,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=718;
-									atlOffset=0.89810371;
+									atlOffset=-140.66;
 								};
 								class Item24
 								{
@@ -30649,14 +30662,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_09";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -30688,14 +30701,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_09";
 														};
 													};
 												};
@@ -30737,14 +30750,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_10";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -30776,14 +30789,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_10";
 														};
 													};
 												};
@@ -30825,14 +30838,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="GreekHead_A3_06";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -30864,14 +30877,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="GreekHead_A3_06";
 														};
 													};
 												};
@@ -30913,14 +30926,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_07";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -30952,14 +30965,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_07";
 														};
 													};
 												};
@@ -31001,14 +31014,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_03";
 														};
 													};
 												};
@@ -31040,14 +31053,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_03";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -31089,14 +31102,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="AfricanHead_01";
 														};
 													};
 												};
@@ -31128,14 +31141,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="AfricanHead_01";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -31177,14 +31190,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_15";
 														};
 													};
 												};
@@ -31216,14 +31229,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_15";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -31236,7 +31249,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=928;
-									atlOffset=0.0089035034;
+									atlOffset=-140.66;
 								};
 								class Item89
 								{
@@ -31385,7 +31398,7 @@ class Mission
 									};
 									id=940;
 									type="Land_Can_V1_F";
-									atlOffset=1.7990398;
+									atlOffset=1.7590027;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -31559,7 +31572,7 @@ class Mission
 										class Attribute1
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -32344,7 +32357,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -33850,7 +33863,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -35422,14 +35435,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_20";
 														};
 													};
 												};
@@ -35461,14 +35474,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_20";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -35510,14 +35523,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_12";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -35549,14 +35562,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_12";
 														};
 													};
 												};
@@ -35569,7 +35582,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1114;
-									atlOffset=0.00017547607;
+									atlOffset=-140.66;
 								};
 								class Item9
 								{
@@ -36782,7 +36795,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -36830,7 +36843,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -36878,7 +36891,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -36926,7 +36939,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37115,7 +37128,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37163,7 +37176,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37211,7 +37224,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37259,7 +37272,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37307,7 +37320,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -37556,7 +37569,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -38702,6 +38715,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1237;
+									atlOffset=-140.66;
 								};
 								class Item22
 								{
@@ -38885,7 +38899,7 @@ class Mission
 								};
 							};
 							id=1196;
-							atlOffset=0.096845627;
+							atlOffset=-0.06842041;
 						};
 						class Item9
 						{
@@ -38917,7 +38931,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -40589,14 +40603,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="WhiteHead_10";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -40628,14 +40642,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="WhiteHead_10";
 														};
 													};
 												};
@@ -40846,7 +40860,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1306;
-									atlOffset=4.3869019e-05;
+									atlOffset=-140.66;
 								};
 								class Item41
 								{
@@ -42235,6 +42249,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=3885;
+									atlOffset=-140.66;
 								};
 								class Item2
 								{
@@ -42325,14 +42340,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42364,14 +42379,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42469,14 +42484,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42508,14 +42523,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42556,14 +42571,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42595,14 +42610,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42643,14 +42658,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42682,14 +42697,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42730,14 +42745,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42769,14 +42784,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42817,14 +42832,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42856,14 +42871,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42904,14 +42919,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -42943,14 +42958,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -42965,6 +42980,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=3887;
+									atlOffset=-140.66;
 								};
 								class Item3
 								{
@@ -43079,7 +43095,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -43126,7 +43142,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -45211,7 +45227,7 @@ class Mission
 										class Attribute1
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -45354,7 +45370,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -45504,7 +45520,7 @@ class Mission
 												class Attribute2
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -45674,7 +45690,7 @@ class Mission
 												class Attribute2
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -45912,7 +45928,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1528;
-									atlOffset=0.00021934509;
+									atlOffset=-140.66;
 								};
 								class Item1
 								{
@@ -46061,7 +46077,7 @@ class Mission
 												class Attribute2
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -46230,7 +46246,7 @@ class Mission
 												class Attribute2
 												{
 													property="ObjectCollision";
-													expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+													expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 													class Value
 													{
 														class data
@@ -46427,6 +46443,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1564;
+									atlOffset=-140.66;
 								};
 								class Item3
 								{
@@ -46469,14 +46486,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -46508,14 +46525,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -46599,7 +46616,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1571;
-									atlOffset=-0.019292831;
+									atlOffset=-140.66;
 								};
 								class Item4
 								{
@@ -46641,14 +46658,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -46680,14 +46697,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -46745,6 +46762,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=1577;
+									atlOffset=-140.66;
 								};
 								class Item5
 								{
@@ -65241,14 +65259,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -65280,14 +65298,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -65416,7 +65434,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=3283;
-									atlOffset=0.00016021729;
+									atlOffset=-140.66;
 								};
 								class Item535
 								{
@@ -65516,14 +65534,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -65555,14 +65573,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -65715,7 +65733,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=3295;
-									atlOffset=0.17967987;
+									atlOffset=-140.66;
 								};
 								class Item536
 								{
@@ -65758,14 +65776,14 @@ class Mission
 												};
 												class Attribute1
 												{
-													property="enableStamina";
-													expression="_this enablestamina _value;";
+													property="face";
+													expression="_this setface _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="BOOL";
-															value=0;
+															singleType="STRING";
+															value="Default";
 														};
 													};
 												};
@@ -65797,14 +65815,14 @@ class Mission
 												};
 												class Attribute4
 												{
-													property="face";
-													expression="_this setface _value;";
+													property="enableStamina";
+													expression="_this enablestamina _value;";
 													class Value
 													{
 														class data
 														{
-															singleType="STRING";
-															value="Default";
+															singleType="BOOL";
+															value=0;
 														};
 													};
 												};
@@ -65927,7 +65945,7 @@ class Mission
 										dynamicSimulation=1;
 									};
 									id=3310;
-									atlOffset=0.00027275085;
+									atlOffset=-140.66;
 								};
 								class Item537
 								{
@@ -72233,7 +72251,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72281,7 +72299,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72329,7 +72347,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72377,7 +72395,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72425,7 +72443,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72473,7 +72491,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72521,7 +72539,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72569,7 +72587,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72617,7 +72635,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72665,7 +72683,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72713,7 +72731,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72761,7 +72779,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72809,7 +72827,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72857,7 +72875,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72905,7 +72923,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -72952,7 +72970,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -73000,7 +73018,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -73448,7 +73466,7 @@ class Mission
 									class PositionInfo
 									{
 										position[]={11963.802,25.333384,2170.1641};
-										angles[]={-0,0.031730086,6.2761946};
+										angles[]={0,0.031730086,6.2761946};
 									};
 									areaSize[]={120.817,0,81.032997};
 									areaIsRectangle=1;
@@ -73541,7 +73559,7 @@ class Mission
 							name="HELIPORT";
 							class Entities
 							{
-								items=26;
+								items=6;
 								class Item0
 								{
 									dataType="Object";
@@ -73581,146 +73599,6 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={11929.945,25.37068,2120.0166};
-										angles[]={0,3.1941154,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=1649;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11934.686,25.370678,2126.866};
-										angles[]={0,3.1940687,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=1650;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item3
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11925.876,25.370674,2127.2634};
-										angles[]={0,3.1940868,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=1651;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item4
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11930.128,25.370676,2123.7151};
-										angles[]={0,3.1941319,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=1652;
-									type="PortableHelipadLight_01_green_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item5
-								{
-									dataType="Object";
-									class PositionInfo
-									{
 										position[]={11924.414,30.97418,2092.4634};
 										angles[]={0,1.6540126,0};
 									};
@@ -73751,7 +73629,7 @@ class Mission
 										nAttributes=1;
 									};
 								};
-								class Item6
+								class Item2
 								{
 									dataType="Object";
 									class PositionInfo
@@ -73785,147 +73663,7 @@ class Mission
 										nAttributes=1;
 									};
 								};
-								class Item7
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11903.588,25.370655,2122.3525};
-										angles[]={0,3.1940444,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2035;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item8
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11908.334,25.37068,2129.1968};
-										angles[]={0,3.1941693,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2036;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item9
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11901.136,25.37068,2128.9832};
-										angles[]={0,3.1941717,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2037;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item10
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11903.767,25.370655,2126.0469};
-										angles[]={0,3.1941729,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2038;
-									type="PortableHelipadLight_01_green_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item11
+								class Item3
 								{
 									dataType="Object";
 									class PositionInfo
@@ -73959,147 +73697,7 @@ class Mission
 										nAttributes=1;
 									};
 								};
-								class Item12
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11871.467,25.370478,2119.9558};
-										angles[]={0,3.1941223,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2042;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item13
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11876.205,25.370464,2126.8086};
-										angles[]={0,3.1941719,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2043;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item14
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11867.396,25.370359,2127.2078};
-										angles[]={0,3.1941724,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2044;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item15
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11871.644,25.370342,2123.658};
-										angles[]={0,3.1941721,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2045;
-									type="PortableHelipadLight_01_green_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item16
+								class Item4
 								{
 									dataType="Object";
 									class PositionInfo
@@ -74133,147 +73731,7 @@ class Mission
 										nAttributes=1;
 									};
 								};
-								class Item17
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11961.978,25.369848,2116.8823};
-										angles[]={0,3.1940358,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2051;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item18
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11966.718,25.385242,2123.7241};
-										angles[]={6.2721853,3.19417,0.0080009829};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2052;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item19
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11957.908,25.378855,2124.127};
-										angles[]={6.2801952,3.1941569,0.0019834081};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2053;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item20
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11962.159,25.372337,2120.5767};
-										angles[]={6.2801952,3.1941593,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2054;
-									type="PortableHelipadLight_01_green_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item21
+								class Item5
 								{
 									dataType="Object";
 									class PositionInfo
@@ -74307,149 +73765,9 @@ class Mission
 										nAttributes=1;
 									};
 								};
-								class Item22
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11989.449,25.370399,2113.8901};
-										angles[]={0,3.1941428,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2058;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item23
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11994.19,25.369959,2120.7407};
-										angles[]={0,3.1941514,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2059;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item24
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11985.386,25.369921,2121.1414};
-										angles[]={0,3.1941428,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2060;
-									type="PortableHelipadLight_01_blue_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item25
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={11989.628,25.370399,2117.584};
-										angles[]={0,3.1941428,0};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="if (isServer) then {this setPos [getPos this select 0, getPos this select 1, -0.15]}";
-										disableSimulation=1;
-									};
-									id=2061;
-									type="PortableHelipadLight_01_green_F";
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="BOOL";
-													value=0;
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
 							};
 							id=1627;
-							atlOffset=0.00015068054;
+							atlOffset=0.13928413;
 						};
 						class Item14
 						{
@@ -74487,7 +73805,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74580,7 +73898,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74673,7 +73991,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74766,7 +74084,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74779,7 +74097,7 @@ class Mission
 								class Attribute2
 								{
 									property="ObjectInterior";
-									expression="[_this, ['building_interior', _value]] remoteExecCall ['enableAudioFeature', 0, _this];";
+									expression="private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this enableAudioFeature ['building_interior', _value]} else {if (isServer) then {[_this, ['building_interior', _value]] remoteExecCall ['enableAudioFeature', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74857,7 +74175,7 @@ class Mission
 								class Attribute0
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -74918,7 +74236,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -75010,7 +74328,7 @@ class Mission
 								class Attribute1
 								{
 									property="ObjectCollision";
-									expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 									class Value
 									{
 										class data
@@ -75073,7 +74391,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11790.523,25.946844,2240.478};
-								angles[]={0,2.9256928,-0};
+								angles[]={0,2.9256928,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75090,7 +74408,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11780.357,25.933512,2239.217};
-								angles[]={0,3.5002835,-0};
+								angles[]={0,3.5002835,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75107,7 +74425,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11782.515,25.924538,2239.1953};
-								angles[]={0,3.2295487,-0};
+								angles[]={0,3.2295487,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75124,7 +74442,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11784.966,25.928513,2239.0188};
-								angles[]={0,3.0117123,-0};
+								angles[]={0,3.0117123,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75141,7 +74459,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11776.942,25.93565,2240.2358};
-								angles[]={0,3.5960796,-0};
+								angles[]={0,3.5960796,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75158,7 +74476,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11787.441,25.939259,2240.136};
-								angles[]={0,2.8909714,-0};
+								angles[]={0,2.8909714,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75175,7 +74493,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11774.8,25.927139,2240.1255};
-								angles[]={0,3.7722569,-0};
+								angles[]={0,3.7722569,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75192,7 +74510,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11786.118,25.809137,2270.9092};
-								angles[]={0,0.043489601,-0};
+								angles[]={0,0.043489601,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75209,7 +74527,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11770.429,25.873646,2271.0767};
-								angles[]={0,5.1987815,-0};
+								angles[]={0,5.1987815,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75226,7 +74544,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={11794.22,25.874935,2268.3569};
-								angles[]={0,5.9925652,-0};
+								angles[]={0,5.9925652,0};
 							};
 							side="Empty";
 							flags=5;
@@ -75281,7 +74599,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75370,7 +74688,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75458,7 +74776,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75546,7 +74864,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75634,7 +74952,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75722,7 +75040,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75810,7 +75128,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -75887,7 +75205,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -75931,7 +75249,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76019,7 +75337,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76107,7 +75425,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76195,7 +75513,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76296,7 +75614,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76384,7 +75702,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76472,7 +75790,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76560,7 +75878,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76637,7 +75955,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -76681,7 +75999,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76769,7 +76087,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76857,7 +76175,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -76945,7 +76263,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77046,7 +76364,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77134,7 +76452,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77222,7 +76540,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77310,7 +76628,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77387,7 +76705,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -77431,7 +76749,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77519,7 +76837,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77607,7 +76925,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77695,7 +77013,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77796,7 +77114,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77884,7 +77202,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -77972,7 +77290,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78060,7 +77378,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78137,7 +77455,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -78181,7 +77499,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78269,7 +77587,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78357,7 +77675,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78445,7 +77763,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78533,7 +77851,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78621,7 +77939,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78709,7 +78027,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78786,7 +78104,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -78829,7 +78147,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78917,7 +78235,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -78994,7 +78312,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -79038,7 +78356,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79126,7 +78444,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79214,7 +78532,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79302,7 +78620,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79390,7 +78708,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79478,7 +78796,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79555,7 +78873,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -79598,7 +78916,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79686,7 +79004,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79774,7 +79092,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79862,7 +79180,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -79950,7 +79268,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80038,7 +79356,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80126,7 +79444,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80214,7 +79532,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80302,7 +79620,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80390,7 +79708,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80478,7 +79796,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80566,7 +79884,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80654,7 +79972,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80742,7 +80060,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80830,7 +80148,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80918,7 +80236,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -80995,7 +80313,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -81038,7 +80356,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81126,7 +80444,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81214,7 +80532,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81302,7 +80620,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81390,7 +80708,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81478,7 +80796,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81566,7 +80884,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81654,7 +80972,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81731,7 +81049,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -81775,7 +81093,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81864,7 +81182,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -81953,7 +81271,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -82042,7 +81360,7 @@ class Mission
 										class Attribute0
 										{
 											property="ObjectCollision";
-											expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+											expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 											class Value
 											{
 												class data
@@ -89607,7 +88925,7 @@ class Mission
 														class Attribute0
 														{
 															property="ObjectCollision";
-															expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+															expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 															class Value
 															{
 																class data
@@ -89641,7 +88959,7 @@ class Mission
 														class Attribute0
 														{
 															property="ObjectCollision";
-															expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+															expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 															class Value
 															{
 																class data
@@ -89675,7 +88993,7 @@ class Mission
 														class Attribute0
 														{
 															property="ObjectCollision";
-															expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+															expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 															class Value
 															{
 																class data
@@ -89709,7 +89027,7 @@ class Mission
 														class Attribute0
 														{
 															property="ObjectCollision";
-															expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+															expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 															class Value
 															{
 																class data
@@ -89743,7 +89061,7 @@ class Mission
 														class Attribute0
 														{
 															property="ObjectCollision";
-															expression="private _actualValue = _value; if (_actualValue isEqualType []) then { _actualValue = _actualValue # 0 }; if (_actualValue isEqualType 0) then { _actualValue = _actualValue isEqualTo 1 }; [_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+															expression="private _actualValue = _value; if (_actualValue isEqualType []) then {_actualValue = _actualValue # 0}; if (_actualValue isEqualType 0) then {_actualValue = _actualValue isEqualTo 1}; private _nid = netId _this; if (isNil '_nid' || {_nid in ['0:0', '']}) then {_this setPhysicsCollisionFlag _actualValue} else {if (isServer) then {[_this, _actualValue] remoteExecCall ['setPhysicsCollisionFlag', 0, _this]}};";
 															class Value
 															{
 																class data
