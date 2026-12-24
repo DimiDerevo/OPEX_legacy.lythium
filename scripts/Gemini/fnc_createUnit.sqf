@@ -157,12 +157,12 @@
 			if ((typeOf _unit) in [OPEX_enemy_teamLeader]) then {_intelProbability = 9} else {_intelProbability = 3};
 			if (round (random 100) <= _intelProbability) then {_unit setVariable ["heldIntel", round (random 10), true]} else {_unit setVariable ["heldIntel", 0, true]};
 
-			_unit setSkill ["aimingAccuracy", random [0.2, 0.25 , 0.32]];
+			_unit setSkill ["aimingAccuracy", random ([OPEX_enemy_skillAccuracy, OPEX_enemy_skillAccuracyElite] select ((typeOf _unit) == OPEX_enemy_marksman))];
 			_unit setSkill ["aimingSpeed", 0.1];
 			_unit setSkill ["endurance", 1];
-			_unit setSkill ["spotTime", 1];
-			_unit setSkill ["courage", random [0.8, 0.9, 1]];
-			_unit setSkill ["aimingShake", random [0.15, 0.35 , 0.5]];
+			_unit setSkill ["spotTime", random OPEX_enemy_skillSpotTime];
+			_unit setSkill ["courage", random OPEX_enemy_skillCourage];
+			_unit setSkill ["aimingShake", random OPEX_enemy_skillShake];
 			_unit setSkill ["commanding", random [0.5, 0.8, 1.0]];
 			_unit setSkill ["spotDistance", random [0.25, 0.4 , 0.6]];
 			_unit setSkill ["reloadSpeed", random [0.25, 0.4 , 0.6]];

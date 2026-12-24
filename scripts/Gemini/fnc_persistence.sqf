@@ -109,7 +109,7 @@
 	Gemini_fnc_persistence_getVehiclesData =
 		{
 			private _data = [];
-			private _allVehicles = vehicles select {(_x isKindOf "Car") || (_x isKindOf "Tank") || (_x isKindOf "Air") || (_x isKindOf "UAV") || (_x isKindOf "Ship")};
+			private _allVehicles = vehicles select {((_x isKindOf "Car") || (_x isKindOf "Tank") || (_x isKindOf "Air") || (_x isKindOf "UAV") || (_x isKindOf "Ship")) && {!(_x isKindOf "ACE_friesBase")}}; // without the rope helpers that ACE adds to helicopters
 			private _neededVehicles = [];
 			if (count _allVehicles == 0) exitWith {OPEX_persistentData_server set [1, []]};
 			{for "_i" from 0 to (count OPEX_locations_safe - 1) do {if (_x inArea (OPEX_locations_safe select _i)) then {_neededVehicles append [_x]}}} forEach _allVehicles;
@@ -120,7 +120,7 @@
 				private _position = getPosATL _x;
 				private _direction = getDir _x;
 				private _damage = damage _x;
-				private _damages = getAllHitPointsDamage _x select 2; // {_x setHitIndex [_forEachIndex, _x]} forEach _damage;
+				private _damages = (getAllHitPointsDamage _x) param [2, []]; // {_x setHitIndex [_forEachIndex, _x]} forEach _damage;
 				private _fuel = fuel _x;
 				private ["_ammo"];
 				if (finite getAmmoCargo _x) then {_ammo = getAmmoCargo _x} else {_ammo = -1};
@@ -248,8 +248,6 @@
 									_vehicles = _this select 0;
 									_vehicle = _this select 1;
 									_i = _this select 2;
-									_vehicle setDamage (_vehicles select _i select 4);
-									{_vehicle setHitIndex [_forEachIndex, _x]} forEach (_vehicles select _i select 5);
 									_vehicle setFuel (_vehicles select _i select 6);
 									if (_vehicles select _i select 7 != -1) then {_vehicle setAmmoCargo (_vehicles select _i select 7)};
 									clearWeaponCargoGlobal _vehicle; clearMagazineCargoGlobal _vehicle; clearItemCargoGlobal _vehicle; clearBackpackCargoGlobal _vehicle; 
@@ -259,6 +257,13 @@
 									for "_j" from 0 to ((count (OPEX_persistentData_server select 1 select _i select 8 select 3 select 0)) - 1) do {_vehicle addBackpackCargoGlobal [OPEX_persistentData_server select 1 select _i select 8 select 3 select 0 select _j, OPEX_persistentData_server select 1 select _i select 8 select 3 select 1 select _j]};
 									_vehicle lock (_vehicles select _i select 9);
 									_vehicle enableSimulationGlobal (_vehicles select _i select 10);
+
+									// the saved damage comes last: Gemini_fnc_createVehicle sets the damage to 0 until its own thread is done
+									// false = no destruction effects, so a saved wreck does not explode in the base
+									private _timeout = time + 60;
+									waitUntil {sleep 0.5; (isNull _vehicle) || {_vehicle getVariable ["OPEX_spawnDone", false]} || {time > _timeout}};
+									_vehicle setDamage [_vehicles select _i select 4, false];
+									{_vehicle setHitIndex [_forEachIndex, _x, false]} forEach (_vehicles select _i select 5);
 								};
 						};
 				};

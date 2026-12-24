@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -23,6 +23,8 @@ private _roadPos = getPosATL _road;
 private _dir1 = [_road, _road1] call BIS_fnc_dirTo;
 private _dir2 = [_road, _road2] call BIS_fnc_dirTo;
 
+[_entry, _roadPos, OPEX_enemy_side1] call Gemini_fnc_ambientWatch;
+
 // SPAWNING ROADBLOCK
 private _roadblock = selectRandom ["compositions\enemyRoadblock_a.sqf", "compositions\enemyRoadblock_b.sqf", "compositions\enemyRoadblock_c.sqf", "compositions\enemyRoadblock_d.sqf"];
 0 = [_roadPos, selectRandom [_dir1, _dir2], call (compile (preprocessFileLineNumbers _roadblock))] call BIS_fnc_ObjectsMapper;
@@ -41,17 +43,9 @@ if (isNil "_squad") exitWith {};
 [_roadPos, 25, random 5, OPEX_enemy_side1, OPEX_enemy_units, OPEX_enemy_AIskill] call Gemini_fnc_spawnUnitsStandingInside;
 // [OPEX_enemy_side1, ["infantry"], selectRandom [2,2,3,3,3,5], _roadPos, [10, 100], "patrol", _roadPos, OPEX_enemy_AIskill, 75] call Gemini_fnc_spawnSquad;
 
-OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) + 1)];
-
 // SPAWNING VEHICLES
-[OPEX_enemy_armored + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _roadPos, [10,30], [OPEX_enemy_units, ceil (random 3)], 50] call Gemini_fnc_spawnVehicle;
-[OPEX_enemy_armored + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles + OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _roadPos, [10,30], [OPEX_enemy_units, ceil (random 3)], 50] call Gemini_fnc_spawnVehicle;
-
-[_roadPos, _index] spawn {
-	params ["_roadPos", "_index"];
-	waitUntil {sleep 5; (_roadPos call Gemini_fnc_isUnplayedArea)};
-	OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) - 1)];
-};
+[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _roadPos, [10,30], [OPEX_enemy_units, ceil (random 3)], 50] call Gemini_fnc_spawnVehicle;
+[OPEX_enemy_motorizedVehicles, OPEX_enemy_side1, _roadPos, [10,30], [OPEX_enemy_units, ceil (random 3)], 50] call Gemini_fnc_spawnVehicle;
 
 // DEBUGGING
 if (OPEX_debug) then {

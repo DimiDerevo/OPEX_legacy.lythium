@@ -92,22 +92,23 @@
 	OPEX_enemy_marksman = "LOP_AM_OPF_Infantry_Marksman";
 	OPEX_enemy_crewman = "LOP_AM_OPF_Infantry_Rifleman_2";
 	OPEX_enemy_commonUnits = [OPEX_enemy_rifleman];
-	OPEX_enemy_specialUnits = [OPEX_enemy_grenadier, OPEX_enemy_MG, OPEX_enemy_AT, OPEX_enemy_marksman, OPEX_enemy_AA];
-	OPEX_enemy_allUnitsWeights = [1, 0.3, 0.5, 0.5, 0.15, 0.05];
+	OPEX_enemy_specialUnits = [OPEX_enemy_grenadier, OPEX_enemy_MG, OPEX_enemy_AT, OPEX_enemy_marksman];
+	OPEX_enemy_allUnitsWeights = [0.68, 0.03, 0.11, 0.11, 0.07, 0]; // the AA soldier comes only with a boss team
 	OPEX_enemy_allUnits = [OPEX_enemy_rifleman, OPEX_enemy_grenadier, OPEX_enemy_MG, OPEX_enemy_AT, OPEX_enemy_marksman, OPEX_enemy_AA];
 	OPEX_enemy_units = [];
-	for "_i" from 1 to 100 do {OPEX_enemy_units pushBack OPEX_enemy_rifleman};
-	for "_i" from 1 to 30 do {OPEX_enemy_units pushBack OPEX_enemy_grenadier};
-	for "_i" from 1 to 50 do {OPEX_enemy_units pushBack OPEX_enemy_MG};
-	for "_i" from 1 to 70 do {OPEX_enemy_units pushBack OPEX_enemy_AT};
-	for "_i" from 1 to 15 do {OPEX_enemy_units pushBack OPEX_enemy_marksman};
-	for "_i" from 1 to 5 do {OPEX_enemy_units pushBack OPEX_enemy_AA};
+	for "_i" from 1 to 68 do {OPEX_enemy_units pushBack OPEX_enemy_rifleman};
+	for "_i" from 1 to 3 do {OPEX_enemy_units pushBack OPEX_enemy_grenadier};
+	for "_i" from 1 to 11 do {OPEX_enemy_units pushBack OPEX_enemy_MG};
+	for "_i" from 1 to 11 do {OPEX_enemy_units pushBack OPEX_enemy_AT};
+	for "_i" from 1 to 7 do {OPEX_enemy_units pushBack OPEX_enemy_marksman};
 
 	// VEHICLES
 	OPEX_enemy_transportTrucks = ["LOP_AFR_Civ_Ural", "LOP_AFR_Civ_Ural_open"];
 	OPEX_enemy_fuelTrucks = ["RHS_Ural_Fuel_MSV_01"];
-	OPEX_enemy_transportCars = ["RDS_JAWA353_Civ_01", "RDS_MMT_Civ_01", "RDS_Old_bike_Civ_01", "LOP_AM_OPF_Landrover", "LOP_AFR_Civ_Ural", "LOP_AFR_Civ_Ural_open", "LOP_TAK_Civ_UAZ", "LOP_TAK_Civ_UAZ_Open", "LOP_AM_OPF_UAZ", "LOP_AM_OPF_UAZ_Open", "RDS_Ikarus_Civ_02", "RDS_S1203_Civ_01", "RDS_S1203_Civ_03", "RDS_Gaz24_Civ_01", "RDS_Gaz24_Civ_02", "RDS_Gaz24_Civ_03", "RDS_Lada_Civ_01", "RDS_Lada_Civ_02", "RDS_Lada_Civ_03", "RDS_Lada_Civ_04"];
-	OPEX_enemy_combatCars = ["LOP_PESH_IND_M1025_W_M2", "LOP_PESH_IND_M1025_W_Mk19","LOP_AM_OPF_Landrover_M2", "LOP_AM_OPF_UAZ_DSHKM", "LOP_AM_OPF_UAZ_AGS", "LOP_AM_OPF_UAZ_SPG", "LOP_AM_OPF_Nissan_PKM", "LOP_AM_OPF_Landrover_SPG9", "LOP_AM_OPF_Landrover_M2", "LOP_AM_OPF_UAZ_DSHKM", "LOP_AM_OPF_UAZ_AGS", "LOP_AM_OPF_UAZ_SPG", "LOP_AM_OPF_Nissan_PKM", "LOP_AM_OPF_Landrover_SPG9"];
+	OPEX_enemy_motorcycles = ["RDS_JAWA353_Civ_01", "RDS_MMT_Civ_01", "RDS_Old_bike_Civ_01"]; // too small for a squad
+	OPEX_enemy_transportCars = ["RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "RDS_JAWA353_Civ_01", "LOP_AM_OPF_Landrover", "LOP_AM_OPF_UAZ", "RDS_MMT_Civ_01", "RDS_Old_bike_Civ_01", "LOP_AM_OPF_Landrover", "LOP_AFR_Civ_Ural", "LOP_AFR_Civ_Ural_open", "LOP_TAK_Civ_UAZ", "LOP_TAK_Civ_UAZ_Open", "LOP_AM_OPF_UAZ", "LOP_AM_OPF_UAZ_Open", "RDS_Ikarus_Civ_02", "RDS_S1203_Civ_01", "RDS_S1203_Civ_03", "RDS_Gaz24_Civ_01", "RDS_Gaz24_Civ_02", "RDS_Gaz24_Civ_03", "RDS_Lada_Civ_01", "RDS_Lada_Civ_02", "RDS_Lada_Civ_03", "RDS_Lada_Civ_04"];
+	OPEX_enemy_combatCars = ["LOP_AM_OPF_Nissan_PKM", "LOP_AM_OPF_Nissan_PKM", "LOP_AM_OPF_Nissan_PKM", "LOP_AM_OPF_UAZ_DSHKM", "LOP_AM_OPF_UAZ_DSHKM", "LOP_AM_OPF_Landrover_M2", "LOP_AM_OPF_Landrover_M2", "LOP_AM_OPF_UAZ_SPG", "LOP_AM_OPF_Landrover_SPG9", "LOP_AM_OPF_UAZ_AGS"];
+	OPEX_enemy_bossCars = ["LOP_PESH_IND_M1025_W_M2", "LOP_PESH_IND_M1025_W_Mk19"]; // captured Humvees
 	OPEX_enemy_motorizedVehicles = OPEX_enemy_transportTrucks + OPEX_enemy_transportCars + OPEX_enemy_combatCars;
 	OPEX_enemy_zodiacs = ["I_G_Boat_Transport_01_F", "O_G_Boat_Transport_01_F"];
 	OPEX_enemy_ships = ["C_Boat_Civil_01_F"];
@@ -115,7 +116,7 @@
 	OPEX_enemy_MGstatics = ["LOP_AM_OPF_Static_DSHKM", "LOP_AM_OPF_Kord", "LOP_AM_OPF_Kord_High", "LOP_AM_OPF_Static_M2", "LOP_AM_OPF_Static_M2_MiniTripod", "LOP_AM_OPF_NSV_TriPod"];
 	OPEX_enemy_GLstatics = ["LOP_AM_OPF_AGS30_TriPod", "LOP_AM_OPF_Static_Mk19_TriPod"];
 	OPEX_enemy_ATstatics = ["LOP_AM_OPF_Static_SPG9", "LOP_AM_OPF_Static_AT4"];
-	OPEX_enemy_AAstatics = ["LOP_AM_OPF_Igla_AA_pod", "LOP_AM_OPF_Static_ZU23"];
+	OPEX_enemy_AAstatics = ["LOP_AM_OPF_Static_ZU23"];
 	OPEX_enemy_mortarStatics = ["rhs_2b14_82mm_msv"];
 	OPEX_enemy_artilleryBatteries = ["rhs_D30_msv"];
 	OPEX_enemy_AAbatteries = ["LOP_ISTS_OPF_ZSU234"];
@@ -131,6 +132,7 @@
 	OPEX_enemy_precisionRifles = ["rhs_weap_svdo", "rhs_weap_m76"];
 	OPEX_enemy_sniperRifles = ["rhs_weap_svdo", "rhs_weap_m76"];
 	OPEX_enemy_ATlaunchers = ["rhs_weap_m80", "rhs_weap_rpg75", "rhs_weap_rpg18", "rhs_weap_rpg7", "rhs_weap_panzerfaust60", "rhs_weap_m72a7"];
+	OPEX_enemy_ATlaunchersWeights = ["rhs_weap_rpg7", 5, "rhs_weap_m80", 1, "rhs_weap_rpg75", 1, "rhs_weap_rpg18", 1, "rhs_weap_panzerfaust60", 1, "rhs_weap_m72a7", 1]; // launchers of the AT soldiers only: 5 of 10 are RPG-7. Crates use the list above
 	OPEX_enemy_AAlaunchers = ["rhs_weap_igla", "rhs_weap_fim92", "BWA3_Fliegerfaust"];
 
 	// VARIOUS ITEMS

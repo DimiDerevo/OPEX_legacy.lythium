@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -10,6 +10,8 @@ if ([_position, [west], 500] call Gemini_fnc_areEnemiesNearby) exitWith {};
 private _lightSourcePos =  ["land", _position, 1, 10, 2] call Gemini_fnc_findPos;
 if (_lightSourcePos isEqualTo [0,0,0]) exitWith {};
 
+[_entry, _position, OPEX_enemy_side1] call Gemini_fnc_ambientWatch;
+
 // SPAWNING BIVOUAC
 private _lightSource = [["Campfire_burning_F"], _lightSourcePos] call Gemini_fnc_createVehicle; ["Land_ClutterCutter_large_F", _lightSource] call Gemini_fnc_createVehicle;
 for "_i" from 1 to (round random 3) do {private _woodPile = [["Land_WoodenLog_F", "Land_WoodPile_F", "Land_WoodPile_large_F"], ["land", _lightSource, 1, 10, 2] call Gemini_fnc_findPos] call Gemini_fnc_createVehicle};
@@ -19,14 +21,6 @@ for "_i" from 1 to (round random 5) do {private _sleepingBag = [["Land_Sleeping_
 // SPAWNING ENEMIES
 [OPEX_enemy_side1, ["infantry"], selectRandom [2,3,4,5], _lightSource, [2, 7.5], "talk", [], OPEX_enemy_AIskill, 100] call Gemini_fnc_spawnSquad;
 // [OPEX_enemy_side1, ["infantry"], 2, _lightSource, [50, 100], "patrol", _lightSource, OPEX_enemy_AIskill, 75] call Gemini_fnc_spawnSquad;
-
-OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) + 1)];
-
-[_position, _index] spawn {
-	params ["_position", "_index"];
-	waitUntil {sleep 5; (_position call Gemini_fnc_isUnplayedArea)};
-	OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) - 1)];
-};
 
 // DEBUGGING
 if (OPEX_debug) then {

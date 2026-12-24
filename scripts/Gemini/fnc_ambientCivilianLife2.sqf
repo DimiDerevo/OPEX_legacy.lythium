@@ -33,5 +33,6 @@ for "_i" from 1 to ((_maxCiviliansNearby - count _nearbyCivilians) min 30) do {
 		else {_randomPos = [[[position _randomBuilding, 50]],["water"]] call BIS_fnc_randomPos};
 		// SPAWNING CIVILIAN
 		private _civilian = [OPEX_civilian_side1, grpNull, OPEX_civilian_units, _randomPos, OPEX_civilian_AIskill] call Gemini_fnc_createUnit;
+		_ambientCivsCount = _ambientCivsCount + 1;
 	};
 };

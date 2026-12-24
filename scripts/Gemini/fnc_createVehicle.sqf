@@ -15,8 +15,20 @@ private _lifeTime = param [4, "distance", [""]];
 private _canBeCarried = param [5, false, [false]];
 
 // CREATING VEHICLE
-private _tempPosition = [(_position select 0) + random 500 - random 500, (_position select 1) + random 500 - random 500, 500 + (random 500)];
-private _vehicle = createVehicle [_vehicleType, _tempPosition, [], 0, "CAN_COLLIDE"];
+// The object gets its final position in one frame, because the callers read this position immediately.
+// Simulation and damage stay off for the first seconds, so a collision at the spawn point does no harm.
+private _vehicle = objNull;
+private _isItem = false;
+isNil
+	{
+		_vehicle = createVehicle [_vehicleType, [_position select 0, _position select 1, 0], [], 0, "CAN_COLLIDE"];
+		_vehicle enableSimulationGlobal false;
+		_vehicle allowDamage false;
+		_isItem = (!(_vehicle isKindOf "car")) && (!(_vehicle isKindOf "tank")) && (!(_vehicle isKindOf "air")) && (!(_vehicle isKindOf "ship"));
+		_vehicle setDir _direction;
+		_vehicle setPosATL [_position select 0, _position select 1, [0.25, 0] select _isItem];
+		_vehicle setVectorUp (surfaceNormal _position);
+	};
 
 // SETTING VEHICLE NAME (REQUIRED FOR SEVERAL SCRIPTS)
 if ((_vehicle isKindOf "car") || (_vehicle isKindOf "tank") || (_vehicle isKindOf "air") || (_vehicle isKindOf "ship")) then
@@ -26,23 +38,15 @@ if ((_vehicle isKindOf "car") || (_vehicle isKindOf "tank") || (_vehicle isKindO
 	};
 
 // SETTING VEHICLE
-_vehicle setDir _direction;
 _vehicle setFuel (0.5 + (random 0.5));
-_vehicle enableSimulationGlobal false;
-_vehicle allowDamage false;
-[_vehicle, _position, _destroyable] spawn
+[_vehicle, _destroyable, _isItem] spawn
 	{
-		private _vehicle = _this select 0;
-		private _position = _this select 1;
-		private _destroyable = _this select 2;
+		params ["_vehicle", "_destroyable", "_isItem"];
 		sleep 1;
-		_vehicle setPosATL [_position select 0, _position select 1, 0];
-		_vehicle setVectorUp (surfaceNormal (position _vehicle));
-		_vehicle setPosATL [(getPos _vehicle) select 0, (getPos _vehicle) select 1, 0.25];
+		// the caller can turn or move the object after its creation, so it is aligned with the ground again
+		if (isNull attachedTo _vehicle) then {_vehicle setVectorUp (surfaceNormal (getPosATL _vehicle))};
 		_vehicle setDamage 0;
 		sleep 1;
-		if ((_destroyable) && (getPosATL _vehicle select 2 >= 0.5)) then {_vehicle setPosATL [_position select 0, _position select 1, 0.25]};
-		if ((!_destroyable) && (getPosATL _vehicle select 2 >= 0.5)) then {_vehicle setPosATL [_position select 0, _position select 1, 0.25]};
 		if (_destroyable) then {_vehicle enableSimulationGlobal true};
 		_vehicle setDamage 0;
 		sleep 1;
@@ -51,10 +55,9 @@ _vehicle allowDamage false;
 		_vehicle setDamage 0;
 
 		// SETTING ITEMS ON THE GROUND
-		if ((!(_vehicle isKindOf "car")) && (!(_vehicle isKindOf "tank")) && (!(_vehicle isKindOf "air")) && (!(_vehicle isKindOf "ship"))) then
-			{
-				_vehicle setPosATL [(getPos _vehicle) select 0, (getPos _vehicle) select 1, 0];
-			};
+		if (_isItem && {isNull attachedTo _vehicle}) then {_vehicle setPosATL [(getPosATL _vehicle) select 0, (getPosATL _vehicle) select 1, 0]};
+
+		_vehicle setVariable ["OPEX_spawnDone", true]; // from now on the damage of the object stays (used by the save loader)
 	};
 
 // SETTING CARGO

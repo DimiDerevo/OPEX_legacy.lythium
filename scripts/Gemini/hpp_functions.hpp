@@ -37,6 +37,8 @@ class Gemini
 				class ambientFriendlyPatrols2 {file = "scripts\Gemini\fnc_ambientFriendlyPatrols2.sqf";};
 				class ambientFriendlyRoadblocks {file = "scripts\Gemini\fnc_ambientFriendlyRoadblocks.sqf";};
 				class ambientFriendlyRoadblocks2 {file = "scripts\Gemini\fnc_ambientFriendlyRoadblocks2.sqf";};
+				class ambientBoss {file = "scripts\Gemini\fnc_ambientBoss.sqf";};
+				class ambientWatch {file = "scripts\Gemini\fnc_ambientWatch.sqf";};
 				class ambientSpawnController {file = "scripts\Gemini\fnc_ambientSpawnController.sqf";};
 				class ambientCivSpawnController {file = "scripts\Gemini\fnc_ambientCivSpawnController.sqf";};
 				class ambientSleep {file = "scripts\Gemini\fnc_ambientSleep.sqf";};

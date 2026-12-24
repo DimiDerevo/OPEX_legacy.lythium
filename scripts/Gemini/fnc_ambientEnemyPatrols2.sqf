@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -20,13 +20,8 @@ private _squad = [
 	true
 ] call Gemini_fnc_spawnSquad;
 if (isNil "_squad") exitWith {};
-OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) + 1)];
+[_entry, _squad] call Gemini_fnc_ambientWatch;
 
-[_squad, _index] spawn {
-	params ["_squad", "_index"];
-	waitUntil {sleep 5; (!([leader _squad] call Gemini_fnc_isPlayerNearby)) || (count units _squad == 0)};
-	OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) - 1)];
-};
 
 if (OPEX_debug) then {
 	systemChat "AMBIENT PATROL READY !";

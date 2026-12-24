@@ -58,6 +58,7 @@
 	private _probability = param [8, 100, [0]];
 	private _lifeTime = param [9, "distance", [""]];
 	private _isPatrol = param [10, false, [false]];
+	private _vehicleClasses = param [11, [], [[]]]; // (ARRAY OF STRINGS) enemy vehicles for "motorized" (empty = default list)
 
 	// DEBUGGING
 if (OPEX_debug) then
@@ -114,7 +115,7 @@ if (OPEX_debug) then
 	private ["_vehicle"];
 	if (_side == OPEX_enemy_side1) then
 		{
-			if (_type == "motorized") then {_vehicle = [selectRandom OPEX_enemy_motorizedVehicles, _position, random 360, true, _lifeTime] call Gemini_fnc_createVehicle};
+			if (_type == "motorized") then {if (_vehicleClasses isEqualTo []) then {_vehicleClasses = OPEX_enemy_motorizedVehicles - OPEX_enemy_motorcycles}; _vehicle = [selectRandom _vehicleClasses, _position, random 360, true, _lifeTime] call Gemini_fnc_createVehicle};
 			if (_type == "armored") then {_vehicle = [selectRandom OPEX_enemy_armored, _position, random 360, true, _lifeTime] call Gemini_fnc_createVehicle};
 		};
 	if (_side == OPEX_friendly_side1) then

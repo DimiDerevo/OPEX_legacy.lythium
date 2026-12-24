@@ -1,84 +1,92 @@
-params ["_index"];
+/*
+	Spawns ambient groups and sites near the players (server only).
+	All values are in settings\ambient\default.sqf.
+
+	Each group or site is an entry (HASHMAP) in OPEX_ambientEntries: side ("enemy" / "friend"), type, cost, handle, state, closeAt.
+	States: "spawning" -> "active" (set by Gemini_fnc_ambientWatch) -> "closing" (cost stays until closeAt)
+	A spawn script that ends in the state "spawning" found no position. The controller removes this entry.
+*/
 
 if (!isServer) exitWith {};
 waitUntil {!isNil "OPEX_params_ready"}; waitUntil {OPEX_params_ready};
 waitUntil {!isNil "OPEX_playingPlayers"};
 waitUntil {!isNil "OPEX_spawnDistanceMaxi"};
 waitUntil {!isNil "OPEX_validBuildings"};
-
+waitUntil {!isNil "OPEX_assignedTask"};
 
 [] call Gemini_fnc_ambientEnemyIEDsInit;
 OPEX_ambientSpawnHandlerLoop = true;
-OPEX_ambientSpawnBaseInterval = 20;
-DD_playingPlayersTest = 10;
+OPEX_ambientEntries = [];
+DD_playingPlayersTest = 0; // more than 0: use this number in place of the real player count
 DD_disableAmbientSpawnRed = false;
 DD_disableAmbientSpawnBlue = false;
-private _handle = [] spawn {};
-private _interval = OPEX_ambientSpawnBaseInterval;
-private _newSpawnType = "";
-private _playerCount = 0;
-private _newType = "";
 
-OPEX_ambientEnemyData = [ 
-//  ["name",    [current, max], [limit, coef, time multi, base weight]], weight 
-    ["Patrol",          [0, 2], [3, 0.70, 1.0, 1.0]],                    1.0, 
-    ["Bivouac",         [0, 1], [1, 0.30, 2.0, 0.8]],                    0.8, 
-    ["Ambush",          [0, 1], [1, 0.30, 1.5, 0.5]],                    0.5, 
-    ["Cache",           [0, 1], [1, 0.20, 2.0, 0.3]],                    0.3, 
-    ["Garrison",        [0, 1], [1, 0.20, 2.5, 0.3]],                    0.3, 
-    ["Roadblock",       [0, 1], [1, 0.20, 1.5, 0.3]],                    0.3, 
-    ["Reinforcement",   [0, 2], [2, 0.60, 1.0, 0.5]],                    0.5, 
-    ["IED",             [0, 2], [5, 0.50, 1.5, 0.5]],                    0.5 
-];
-
-OPEX_ambientFriendData = [ 
-//  ["name",    [current, max], [limit, coef, time multi, base weight]], weight 
-    ["Patrol",          [0, 1], [2, 0.30, 1.0, 0.8]],                    0.8, 
-    ["Roadblock",       [0, 1], [1, 0.15, 1.5, 0.1]],                    0.1, 
-    ["Air",             [0, 1], [1, 0.10, 1.0, 0.1]],                    0.1 
-];
+private _nextAttempt = 0;
+private _taskActive = false;
+private _bossAt = -1; // -1: no boss for this task
 
 while {true} do {
-    waitUntil {sleep 1; OPEX_playingPlayers isNotEqualTo []};
-    if (OPEX_ambientSpawnHandlerLoop) then {
+	sleep 5;
 
-        _playerCount = (count OPEX_playingPlayers) max 1;
-        //_playerCount = DD_playingPlayersTest max 1;
-        for "_i" from 0 to ((count OPEX_ambientEnemyData) - 1) step 2 do {
-            OPEX_ambientEnemyData#_i#1 set [1, round (OPEX_ambientEnemyData#_i#2#0 min (1 + OPEX_ambientEnemyData#_i#2#1 * (_playerCount - 1) ^ 0.7))]; // Updating new max enemy type count based on player count
-            OPEX_ambientEnemyData set [_i+1, 0 max (OPEX_ambientEnemyData#_i#2#3 * (linearConversion [OPEX_ambientEnemyData#_i#1#1, 0, OPEX_ambientEnemyData#_i#1#0, 0, 1, true]))]; // Updating weight of enemy type based on current amount of this type
-        };
-        for "_i" from 0 to ((count OPEX_ambientFriendData) - 1) step 2 do {
-            OPEX_ambientFriendData#_i#1 set [1, round (OPEX_ambientFriendData#_i#2#0 min (1 + OPEX_ambientFriendData#_i#2#1 * (_playerCount - 1) ^ 0.5))]; // Updating new max friend type count based on player count
-            OPEX_ambientFriendData set [_i+1, 0 max (OPEX_ambientFriendData#_i#2#3 * (linearConversion [OPEX_ambientFriendData#_i#1#1, 0, OPEX_ambientFriendData#_i#1#0, 0, 1, true]))]; // Updating weight of friend type based on current amount of this type
-        };
+	// REMOVING CLOSED AND FAILED ENTRIES
+	private _failed = OPEX_ambientEntries select {((_x get "state") == "spawning") && {scriptDone (_x get "handle")}};
+	if (_failed isNotEqualTo []) then {
+		_nextAttempt = _nextAttempt min (time + OPEX_ambient_retryInterval);
+		{_x set ["state", "failed"]} forEach _failed;
+		if ((_failed findIf {(_x get "type") == "Boss"}) != -1) then {_bossAt = time + 60}; // the boss found no position: trying again
+	};
+	OPEX_ambientEntries = OPEX_ambientEntries select {((_x get "state") != "failed") && {!(((_x get "state") == "closing") && {time >= (_x get "closeAt")})}};
 
-        _interval = OPEX_ambientSpawnBaseInterval;
-        terminate _handle; // Resetting script
-        
-        switch (["east", "west"] selectRandomWeighted [0.9, 0.1]) do {
-            case "east": {
-                if (DD_disableAmbientSpawnRed) exitwith {};
-                switch ((selectRandomWeighted OPEX_ambientEnemyData)#0) do {
-                    case (OPEX_ambientEnemyData#00#0):    {if (OPEX_ambientEnemyData#00#1#0 < OPEX_ambientEnemyData#00#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#00#2#2; _handle = ([00] spawn Gemini_fnc_ambientEnemyPatrols2)}};
-                    case (OPEX_ambientEnemyData#02#0):    {if (OPEX_ambientEnemyData#02#1#0 < OPEX_ambientEnemyData#02#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#02#2#2; _handle = ([02] spawn Gemini_fnc_ambientEnemyBivouacs2)}};
-                    case (OPEX_ambientEnemyData#04#0):    {if (OPEX_ambientEnemyData#04#1#0 < OPEX_ambientEnemyData#04#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#04#2#2; _handle = ([04] spawn Gemini_fnc_ambientEnemyAmbushes2)}};
-                    case (OPEX_ambientEnemyData#06#0):    {if (OPEX_ambientEnemyData#06#1#0 < OPEX_ambientEnemyData#06#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#06#2#2; _handle = ([06] spawn Gemini_fnc_ambientEnemyCaches2)}};
-                    case (OPEX_ambientEnemyData#08#0):    {if (OPEX_ambientEnemyData#08#1#0 < OPEX_ambientEnemyData#08#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#08#2#2; _handle = ([08] spawn Gemini_fnc_ambientEnemyGarrisons2)}};
-                    case (OPEX_ambientEnemyData#10#0):    {if (OPEX_ambientEnemyData#10#1#0 < OPEX_ambientEnemyData#10#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#10#2#2; _handle = ([10] spawn Gemini_fnc_ambientEnemyRoadblocks2)}};
-                    case (OPEX_ambientEnemyData#12#0):    {if (OPEX_ambientEnemyData#12#1#0 < OPEX_ambientEnemyData#12#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#12#2#2; _handle = ([12] spawn Gemini_fnc_ambientEnemyReinforcements2)}};
-                    case (OPEX_ambientEnemyData#14#0):    {if (OPEX_ambientEnemyData#14#1#0 < OPEX_ambientEnemyData#14#1#1) then  {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientEnemyData#14#2#2; _handle = ([14] spawn Gemini_fnc_ambientEnemyIEDs2)}};
-                };  
-            };
-            case "west": {
-                if (DD_disableAmbientSpawnBlue) exitwith {};
-                switch ((selectRandomWeighted OPEX_ambientFriendData)#0) do {
-                    case (OPEX_ambientFriendData#00#0):    {if ((OPEX_ambientFriendData#00#1#0 < OPEX_ambientFriendData#00#1#1) && !(OPEX_taskID == "06")) then     {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientFriendData#00#2#2; _handle = ([00] spawn Gemini_fnc_ambientFriendlyPatrols2)}};
-                    case (OPEX_ambientFriendData#02#0):    {if (OPEX_ambientFriendData#02#1#0 < OPEX_ambientFriendData#02#1#1) then                                 {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientFriendData#02#2#2; _handle = ([02] spawn Gemini_fnc_ambientFriendlyRoadblocks2)}};
-                    case (OPEX_ambientFriendData#04#0):    {if (OPEX_ambientFriendData#04#1#0 < OPEX_ambientFriendData#04#1#1) then                                 {_interval = OPEX_ambientSpawnBaseInterval * OPEX_ambientFriendData#04#2#2; _handle = ([04] spawn Gemini_fnc_ambientFriendlyAir2)}};
-                };
-            };
-        };
-    };
-    sleep _interval;
+	// ONE CHANCE FOR A BOSS IN EACH TASK
+	if (OPEX_assignedTask && !_taskActive) then {
+		_bossAt = [-1, time + (OPEX_ambient_bossDelay select 0) + random ((OPEX_ambient_bossDelay select 1) - (OPEX_ambient_bossDelay select 0))] select (random 1 < OPEX_ambient_bossChance);
+		if (OPEX_debug) then {diag_log text format ["[AMBIENT] new task, boss: %1", _bossAt > 0]};
+	};
+	if (!OPEX_assignedTask) then {_bossAt = -1};
+	_taskActive = OPEX_assignedTask;
+
+	if (OPEX_ambientSpawnHandlerLoop && {OPEX_playingPlayers isNotEqualTo []}) then {
+		private _players = [count OPEX_playingPlayers, DD_playingPlayersTest] select (DD_playingPlayersTest > 0);
+
+		// BOSS
+		if (OPEX_ambient_bossEnabled && !DD_disableAmbientSpawnRed && {_bossAt > 0} && {time >= _bossAt} && {_players >= OPEX_ambient_bossMinPlayers}) then {
+			_bossAt = -1;
+			private _entry = createHashMapFromArray [["side", "enemy"], ["type", "Boss"], ["cost", OPEX_ambient_bossCost], ["state", "spawning"]];
+			_entry set ["handle", [_entry] spawn Gemini_fnc_ambientBoss];
+			OPEX_ambientEntries pushBack _entry;
+		};
+
+		// NORMAL SPAWN: one script at a time
+		if ((time >= _nextAttempt) && {(OPEX_ambientEntries findIf {(_x get "state") == "spawning"}) == -1}) then {
+			_nextAttempt = time + OPEX_ambient_interval;
+
+			private _isEnemy = random 1 < OPEX_ambient_enemyChance;
+			private _side = ["friend", "enemy"] select _isEnemy;
+			private _types = [OPEX_ambient_friendTypes, OPEX_ambient_enemyTypes] select _isEnemy;
+			private _budget = floor (if (_isEnemy)
+				then {OPEX_ambient_enemyBudgetBase + OPEX_ambient_enemyBudgetPerPlayer * (_players - 1)}
+				else {OPEX_ambient_friendBudgetBase + OPEX_ambient_friendBudgetPerPlayer * (_players - 1)});
+			private _entries = OPEX_ambientEntries select {(_x get "side") == _side};
+			private _used = 0;
+			{_used = _used + (_x get "cost")} forEach _entries;
+
+			// TYPES THAT FIT IN THE FREE BUDGET. The weight goes down when the type comes near its limit
+			private _candidates = [];
+			{
+				_x params ["_name", "_cost", "_limit", "_weight"];
+				private _count = {(_x get "type") == _name} count _entries;
+				if (_name == "IED") then {_limit = _limit min (1 max (ceil (_players / OPEX_ambient_playersPerIED)))};
+				if ((_count < _limit) && {_cost <= (_budget - _used)}) then {_candidates append [_x, _weight * (1 - _count / _limit)]};
+			} forEach _types;
+
+			private _disabled = [DD_disableAmbientSpawnBlue, DD_disableAmbientSpawnRed] select _isEnemy;
+			if (!_disabled && {_candidates isNotEqualTo []}) then {
+				(selectRandomWeighted _candidates) params ["_name", "_cost", "", "", "_function"];
+				private _entry = createHashMapFromArray [["side", _side], ["type", _name], ["cost", _cost], ["state", "spawning"]];
+				_entry set ["handle", [_entry] spawn (missionNamespace getVariable _function)];
+				OPEX_ambientEntries pushBack _entry;
+				if (OPEX_debug) then {diag_log text format ["[AMBIENT] try %1 %2 (cost %3) | players %4 | budget %5/%6 used", _side, _name, _cost, _players, _used, _budget]};
+			};
+		};
+	};
 };

@@ -24,6 +24,7 @@ if (_quantity > 12) then {_quantity = 12};
 for "_i" from 1 to _quantity do
 	{
 		private _unitPos = ["land", _position, _radius select 0, _radius select 1, 1] call Gemini_fnc_findPos;
+		if (_unitPos isEqualTo [0,0,0]) then {continue}; // no valid position: no unit, not a unit at the map corner
 		_unit = [_side, grpNull, _types, _unitPos, _skill, false, _lifeTime] call Gemini_fnc_createUnit;
 		_unit setCombatMode "red";
 		_unit setDir (random 360);

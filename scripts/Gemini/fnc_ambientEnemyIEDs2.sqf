@@ -1,4 +1,4 @@
-﻿params ["_index"];
+﻿params ["_entry"];
 
 if (OPEX_playingPlayers isEqualTo []) exitWith {};
 private _player = selectRandom OPEX_playingPlayers;
@@ -24,13 +24,7 @@ switch _triggerType do
 		case default			{[_IED, position _IED] spawn OPEX_IED_trigger_none};
 	};
 
-OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) + 1)];
-
-[_roadPos, _IED, _index] spawn {
-	params ["_roadPos", "_IED", "_index"];
-	waitUntil {sleep 5; ((_roadPos call Gemini_fnc_isUnplayedArea) || (!alive _IED))};
-	OPEX_ambientEnemyData#_index#1 set [0, ((OPEX_ambientEnemyData#_index#1#0) - 1)];
-};
+[_entry, _IED] call Gemini_fnc_ambientWatch;
 
 // DEBUGGING
 if (OPEX_debug) then
